@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Digital - Solutions Numériques Avancées</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="templatemo-electric-xtra.css" rel="stylesheet">
+</head>
+<body>
+    <form method="POST" action="contact.php">
+    <input type="text" name="name" required placeholder="Nom">
+    <input type="email" name="email" required placeholder="Email">
+    <input type="text" name="subject" required placeholder="Sujet">
+    <textarea name="message" required placeholder="Message"></textarea>
+    <button type="submit">Envoyer</button>
+</form>
+
+    <!-- Fond animé -->
+    <div class="grid-bg"></div>
+    <div class="gradient-overlay"></div>
+    <div class="scanlines"></div>
+
+    <!-- Formes animées -->
+    <div class="shapes-container">
+        <div class="shape shape-circle"></div>
+        <div class="shape shape-triangle"></div>
+        <div class="shape shape-square"></div>
+    </div>
+
+    <!-- Particules flottantes -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF5E00;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00B2FF;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,2 38,14 38,26 20,38 2,26 2,14" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <polygon points="20,8 32,16 32,24 20,32 8,24 8,16" fill="url(#logoGradient)" opacity="0.3"/>
+                    <circle cx="20" cy="20" r="3" fill="url(#logoGradient)"/>
+                </svg>
+                <span class="logo-text">Tech Digital</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#features" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">À propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="text-rotator">
+                <div class="text-set active">
+                    <h1 class="glitch-text" data-text="Nous construisons le futur">Nous construisons le futur</h1>
+                    <p class="subtitle">Solutions numériques innovantes sans limites</p>
+                </div>
+                <div class="text-set">
+                    <h1 class="glitch-text" data-text="Intelligence artificielle et technologie">Intelligence artificielle et technologie</h1>
+                    <p class="subtitle">Vers un monde numérique plus intelligent et fluide</p>
+                </div>
+                <div class="text-set">
+                    <h1 class="glitch-text" data-text="La technologie à votre service">La technologie à votre service</h1>
+                    <p class="subtitle">Pour un futur numérique rempli de créativité</p>
+                </div>
+            </div>
+        </div>
+        <div class="cta-container">
+            <a href="#features" class="cta-button cta-primary">Commencer</a>
+            <a href="#about" class="cta-button cta-secondary">En savoir plus</a>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section class="features" id="features">
+        <h2 class="section-title">Nos services principaux</h2>
+        <div class="features-container">
+            <div class="feature-tabs">
+                <div class="tab-item active" data-tab="webdev">
+                    <span class="tab-icon">🌐</span>
+                    <span>Développement Web</span>
+                </div>
+                <div class="tab-item" data-tab="ai">
+                    <span class="tab-icon">🤖</span>
+                    <span>Intelligence Artificielle</span>
+                </div>
+                <div class="tab-item" data-tab="cybersecurity">
+                    <span class="tab-icon">🔒</span>
+                    <span>Cybersécurité</span>
+                </div>
+                <div class="tab-item" data-tab="marketing">
+                    <span class="tab-icon">📊</span>
+                    <span>Marketing Digital</span>
+                </div>
+                <div class="tab-item" data-tab="cloud">
+                    <span class="tab-icon">☁️</span>
+                    <span>Cloud Computing</span>
+                </div>
+            </div>
+            <div class="feature-content">
+                <div class="content-panel active" id="webdev">
+                    <h3>Développement Web et Applications</h3>
+                    <p>Nous concevons et développons des sites et applications innovants pour répondre à tous vos besoins numériques.</p>
+                    <ul class="feature-list">
+                        <li>Design UI/UX moderne</li>
+                        <li>Applications compatibles tous appareils</li>
+                        <li>Performance rapide et fluide</li>
+                        <li>Intégration facile avec d'autres services</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="ai">
+                    <h3>Solutions d'Intelligence Artificielle</h3>
+                    <p>Nous proposons des solutions AI et automatisation pour améliorer la prise de décision et l’efficacité.</p>
+                    <ul class="feature-list">
+                        <li>Chatbots intelligents</li>
+                        <li>Automatisation des tâches répétitives</li>
+                        <li>Analytique prédictive</li>
+                        <li>Machine Learning et analyse des données</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="cybersecurity">
+                    <h3>Cybersécurité</h3>
+                    <p>Protégez vos données et votre réseau grâce aux technologies de cryptage et de sécurité avancées.</p>
+                    <ul class="feature-list">
+                        <li>Surveillance et protection réseau</li>
+                        <li>Cryptage complet des applications et sites</li>
+                        <li>Tests de vulnérabilité</li>
+                        <li>Conseils en sécurité avancés</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="marketing">
+                    <h3>Marketing Digital</h3>
+                    <p>Nous aidons à atteindre votre public cible avec des stratégies numériques innovantes.</p>
+                    <ul class="feature-list">
+                        <li>Campagnes sur les réseaux sociaux</li>
+                        <li>Optimisation SEO</li>
+                        <li>Branding et identité visuelle</li>
+                        <li>Création de contenu et publicités animées</li>
+                    </ul>
+                </div>
+                <div class="content-panel" id="cloud">
+                    <h3>Cloud Computing</h3>
+                    <p>Solutions cloud avancées pour gérer vos données et applications efficacement.</p>
+                    <ul class="feature-list">
+                        <li>Hébergement cloud et configuration serveurs</li>
+                        <li>VPN et accès sécurisé à distance</li>
+                        <li>Gestion base de données et backup</li>
+                        <li>Intégration 5G et IoT</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section class="about" id="about">
+        <h2 class="section-title">À propos</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Pionniers de l'innovation numérique</h2>
+                <p>Chez Tech Digital, nous ne créons pas seulement la technologie, nous construisons le futur. Notre mission est de permettre aux individus et entreprises d'accéder à des solutions numériques innovantes.</p>
+                <p>Notre équipe combine expertise et recherche pour fournir des solutions révolutionnaires et fiables.</p>
+                <p>Rejoignez-nous pour faire partie de la révolution numérique. Le futur se construit ensemble.</p>
+            </div>
+            <div class="about-visual">
+                <div class="about-graphic"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contactez-nous</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Contactez-nous</h3>
+                <div class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div class="info-details">
+                        <h4>Email</h4>
+                        <p>iklanhamza6@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📱</div>
+                    <div class="info-details">
+                        <h4>Téléphone</h4>
+                        <p>+212 674 527 368</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-details">
+                        <h4>Adresse</h4>
+                        <p>Tanger, Maroc</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#privacy">Politique de confidentialité</a>
+                <a href="#terms">Conditions d'utilisation</a>
+                <a href="#careers">Carrières</a>
+            </div>
+            <p class="copyright">© 2025 Tech Digital. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+<script src="templatemo-electric-scripts.js"></script>
+</body>
+</html>
